@@ -1,8 +1,8 @@
-[![简聊 · Jianliao — Open-source chat for web and Windows](https://raw.githubusercontent.com/jianliao-dev/jianliao-web/main/docs/social-preview.png)](https://jianliao-dev.github.io/jianliao-web/#/login)
+[![简聊 · Jianliao — Open-source chat for web and Windows](https://raw.githubusercontent.com/jianliao-dev/jianliao-web/main/docs/social-preview.png?v=131)](https://jianliao-dev.github.io/jianliao-web/#/login)
 
 <div align="center">
 
-**[一键体验 · Live demo](https://jianliao-dev.github.io/jianliao-web/#/login)**　·　**[Windows x64](https://github.com/jianliao-dev/jianliao-web/releases/tag/v1.3.0)**　·　[中文文档](https://github.com/jianliao-dev/jianliao-web#readme)　·　[English](https://github.com/jianliao-dev/jianliao-web/blob/main/README.en.md)
+**[一键体验 · Live demo](https://jianliao-dev.github.io/jianliao-web/#/login)**　·　**[Windows x64](https://github.com/jianliao-dev/jianliao-web/releases/tag/v1.3.1)**　·　[中文文档](https://github.com/jianliao-dev/jianliao-web#readme)　·　[English](https://github.com/jianliao-dev/jianliao-web/blob/main/README.en.md)
 
 </div>
 
